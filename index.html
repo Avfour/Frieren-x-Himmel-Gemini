@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frieren x Himmel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Libre+Baskerville:wght@400;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="prologue">
+        <div class="prologue-content">
+            <p>Pengalaman web ini lebih maksimal menggunakan mode Desktop dan Landscape.</p>
+            <button id="enter-btn">Enter Web</button>
+        </div>
+        <div id="loading" class="hidden"></div>
+    </div>
+
+    <main id="main-container">
+        <div class="scroll-track">
+            
+            <div class="bg-container" id="bg-group-1">
+                <img src="assets/1.png" class="bg-img" id="bg1" alt="Bg 1">
+                <img src="assets/2.png" class="bg-img" id="bg2" alt="Bg 2">
+            </div>
+            
+            <div class="bg-container hidden-bg" id="bg-group-2">
+                <video src="assets/3.mp4" id="vid3" muted playsinline preload="auto"></video>
+                <img src="assets/4.png" class="bg-img" id="bg4" alt="Bg 4">
+            </div>
+            
+            <div class="bg-container bg-black" id="bg-black"></div>
+
+            <div class="text-layer" id="text-1">
+                <h1 class="title">WHERE TIME MEETS EMOTION</h1>
+                <h2 class="subtitle">Frieren x Himmel</h2>
+            </div>
+
+            <div class="text-layer text-left" id="text-2">
+                <h1 class="name">FRIEREN THE GREAT MAGE</h1>
+                <p class="desc">Frieren is a calm, distant, and seemingly indifferent elven mage, yet she holds a deep curiosity about human emotions. Because of her extremely long lifespan, she tends to take time and relationships for granted, only later realizing how meaningful brief moments with others truly are. She is not very expressive, but gradually reveals a gentle side through small actions, with a personality that is simple, rational, and slightly naive when it comes to understanding feelings.</p>
+            </div>
+
+            <div class="text-layer text-right" id="text-3">
+                <h1 class="name">HIMMEL THE HERO</h1>
+                <p class="desc">Himmel is a kind, charismatic, and selfless hero who always puts others before himself. He carries a strong sense of justice and genuinely enjoys helping people, often acting with confidence and a touch of charm. Despite his heroic image, he is sincere and emotionally aware, valuing connections and memories deeply. His warmth and optimism leave a lasting impact on those around him, especially through the way he treasures even the smallest moments with others.</p>
+            </div>
+
+            <div class="text-layer text-center" id="text-4">
+                <h2 class="final-text">It’s what Himmel the Hero would have done.</h2>
+                <p class="author-text">a piece by Avfour</p>
+            </div>
+            
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
